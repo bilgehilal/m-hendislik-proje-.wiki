@@ -1,0 +1,60 @@
+AKILLI SINIF
+
+
+
+
+Akilli sınıf görsel ve işitsel elektronik teknolojilerin kullanılarak bir sınıfın özel olarak tasarlanmasıyla daha anlaşılabilir ,verimli hale getirilmesiyle bu sayede eğitim kalitesinin arttırılmasını sağlar.Teknolojiye oldukça yatkın olan nesil öğrencilerin dikkatini yine teknoloji kullanarak toplamak ve bahsedilen konuya olan ilgisini arttırmanın en iyi yolu yine teknolojik donanımlardır.Akıllı sınıflarda yapılan otomasyon sistemleriyle bir tuş ile hazır hale getirebilir ve yine bir tuş ile sonlandırabiliriz .görsel ve işitsel nitelikli bilişim teknolojilerinin kullanılarak derslerin daha anlaşılır ve verimli hale getirilmesi bu sayede eğitim kalitesinin artırılması akıllı sınıf teknolojileriyle sağlanmaktadır.
+
+
+
+
+
+
+
+Akıllı Sınıf Uygulamalarının Tarihçesi
+
+
+Akıllı sınıflar,1990 yıllarının ortalarına doğru  Kalifornia Eyaletinde bulunan   San Diego Eyalet Üniversitesi'nin eğitim alanında artan talepleri doğrultusunda  ITS  tarafından hayata geçirilmiştir.  Bilgisayarlar ın ve  multimedya  ekipmanlarının eğitim alanında yaygınlaşmasıyla beraber üniversite bu ekipmanların eğitime sağlayabileceği katkıların farkına varmıştır.  1997 'de fakülte, akıllı sınıf konsollarını kampüs genelinde daha küçük sınıflara uygulama talebinde bulunmuştur. Teknolojinin ilerlemesiyle birlikte ortaya çıkan akıllı sınıflar günümüzde gelişimlerine devam etmektedir
+
+
+Dünyada ilk akıllı sınıf uygulamaları Kanada'da bulunan McGill Üniversitesi'nde olmuştur. Aynı zamanda bu uygulamalar ABD 'de devam etmiş ve Chicago Üniversitesi ,Ohio-State Üniversitesi 
+San Diego Eyalet Üniversitesi bu yönde birçok çalışmada bulunmuştur .
+
+
+
+
+
+
+
+
+Akıllı Sınıf Donanımları
+
+
+Akıllı Tahta:
+Çeşitli eğitim yazılımlarının bilgisayar yardımı ile üzerinde çalıştırabilen, elektronik kalemi ile yazı yazılabilen ve yazılan yazıların çıktısının alına bildiği gelişmiş elektronik yazı tahtasıdır.
+
+Projeksiyon Cihazı :
+Bilgisayardaki görüntüyü istenilen ekrana yansıtan cihaz
+
+Video Konferans Sistemi:
+Ses ve görüntü iletimi sağlayan sistemler.
+
+
+İnteraktif Kameralar :
+Sınıftaki görüntüleri sunum perdesine yada video konferans sistemi ile farklı bir noktaya ileten sistem .
+
+Bilgisayar :
+Tüm sistemleri kontrol eden makine
+
+
+İnteraktif Perde:
+Projeksiyon aletiyle bilgisayardaki istenilen görüntüyü yansıtabilen perde .
+
+Elektronik Tepegöz :
+Görüş alanındaki görüntüyü interaktif perdeye yansıtan cihazdır
+
+Kontrol Odası : 
+Akıllı sınıftaki sistemleri koordine eden kontrol Odası ....
+
+Kürsü:
+Tüm  sınıfın yönetimini sağlayabilen donanım
